@@ -1,128 +1,127 @@
-Advanced Machine Learning, Deep Learning & NLP Projects
+# Advanced Machine Learning, Deep Learning & NLP Projects
 
-Welcome to my repository of practical projects in Machine Learning, Deep Learning, Natural Language Processing (NLP), and Generative AI.
+A collection of practical projects and experiments in **Machine Learning, Deep Learning, Natural Language Processing (NLP), and Generative AI**.
 
-I use this repository to document my learning and practical work with AI technologies, particularly how machine learning models process information, understand language, identify relationships between texts, and retrieve relevant information.
+This repository documents my work with AI techniques for processing human language, identifying semantic relationships, retrieving information, and exploring how machine learning models can be applied to real-world problems.
 
-My main interests include NLP, semantic search, language models, information retrieval, and the use of AI to make information more accessible.
+My primary interests include Natural Language Processing, semantic search, sentence embeddings, information retrieval, language models, and multilingual AI.
 
-About Me
+---
 
-I am a Computer Science teacher and an Information Technology graduate from the University of the Punjab, Pakistan. My interests include Artificial Intelligence, Machine Learning, Natural Language Processing, and Generative AI.
+## About Me
 
-Through these projects, I aim to develop practical skills and explore how AI systems work with human language and information.
+I am an Information Technology graduate from the **University of the Punjab, Pakistan**, currently working as a Computer Science teacher.
 
-Projects
+My technical interests include Artificial Intelligence, Machine Learning, Natural Language Processing, and Generative AI. Through academic and independent projects, I have explored different approaches to language processing, semantic representation, information retrieval, and AI-powered applications.
 
-1. Natural Language Processing (NLP)
+This repository serves as a record of my practical learning, experimentation, and development in these areas.
 
-A collection of projects exploring different approaches to processing and understanding human language.
+---
 
-Project
+## Projects
 
-Description
+### 1. Natural Language Processing (NLP)
 
-Sentence Embeddings and Similarity
+Projects exploring text representation, semantic similarity, information retrieval, and automated text processing.
 
-Exploring sentence embeddings and measuring semantic similarity between text.
+| Project | Description |
+|---|---|
+| [Sentence Embeddings and Similarity](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/Project_1_Sentence_Embeddings_and_Similarity.ipynb) | Explores sentence embeddings and semantic similarity between text. |
+| [Sentence-BERT and Sentence Transformers](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/1%2C2%2C3_NLP_SBERT_Sentence_Transformers_Projects.ipynb) | Explores transformer-based sentence representations and semantic relationships. |
+| [Quora Questions Suggester](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/4%20NLP%20-%20Build_Quora_Questions_Suggester.ipynb) | Identifies and suggests semantically similar questions. |
+| [Research Paper Recommendation](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/5%20NLP%20-%20Similar_Research_Paper_Recommendation.ipynb) | Explores methods for finding research papers related to a given topic or query. |
+| [Question-Answer Retrieval](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/6%20NLP%20-%20Question_Answer_Retrieval.ipynb) | Explores retrieving relevant information in response to user questions. |
+| [Extractive Text Summarization](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/7%20NLP%20-%20Extractive_Text_Summarization.ipynb) | Identifies important sentences to create shorter versions of longer texts. |
 
-Sentence-BERT and Sentence Transformers
+### 2. Generative AI
 
-Working with transformer-based models to generate sentence representations.
+**ReGenRead – AI-Powered Book & Article Regenerator**
 
-Quora Questions Suggester
+An AI-based project developed as part of a Generative AI hackathon. It explores the use of generative AI for working with books and articles.
 
-Developing a system to identify and suggest similar questions.
+[View Project](https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects/blob/main/%E2%80%9CReGenRead%E2%80%9D_%E2%80%93_AI_Powered_Book_%26_Article_Regenerator.ipynb)
 
-Research Paper Recommendation
+---
 
-Exploring NLP techniques to find research papers related to a given query or topic.
+## Technical Skills and Tools
 
-Question-Answer Retrieval
+| Area | Technologies / Methods |
+|---|---|
+| Programming | Python |
+| Natural Language Processing | NLTK, Sentence Transformers, SBERT |
+| Text Representation | Sentence Embeddings, Semantic Similarity |
+| Information Retrieval | Question-Answer Retrieval, Research Paper Recommendation |
+| Machine Learning | Scikit-learn |
+| Deep Learning | Neural Networks, Transformer-based Models |
+| Generative AI | Large Language Models (LLMs) |
+| Development Tools | Jupyter Notebook, Google Colab |
 
-Building a system to retrieve relevant answers based on user questions.
+*Technologies and methods vary across individual projects.*
 
-Extractive Text Summarization
+---
 
-Identifying important sentences from text to produce shorter summaries.
+## Research Interests
 
-2. Generative AI
+My project work has encouraged me to explore questions related to how artificial intelligence processes, represents, and interprets human language.
 
-ReGenRead – AI-Powered Book & Article Regenerator
+My current research interests include:
 
-An AI-based project exploring ways to work with books and articles using generative AI. The project was developed as part of a Generative AI hackathon.
+- **Multilingual Natural Language Processing:** Exploring language technologies across different languages.
+- **Semantic Understanding:** Studying how AI systems represent meaning beyond individual words.
+- **Machine Translation:** Understanding how automated translation systems preserve, change, or lose meaning across languages.
+- **Information Retrieval:** Exploring how AI systems identify and retrieve relevant knowledge from large collections of text.
+- **Human Language and AI:** Understanding the limitations of automated language processing and the importance of human context.
+- **Responsible AI:** Exploring the reliability, fairness, and limitations of AI-powered language technologies.
 
-3. Other AI and Machine Learning Projects
+I am particularly interested in extending my technical experience towards research on machine translation, multilingual communication, cultural context, and linguistic inequality.
 
-This repository also includes practical experiments and notebooks related to machine learning and deep learning.
+---
 
-Technologies and Tools
+## Getting Started
 
-Programming: Python
+The projects are primarily provided as Jupyter notebooks and can be explored using Google Colab or a local Jupyter Notebook environment.
 
-Natural Language Processing: NLTK, Sentence Transformers, SBERT
+### Clone the Repository
 
-Machine Learning: Scikit-learn
-
-Deep Learning: Neural network and transformer-based approaches
-
-Generative AI: Large Language Models and Generative AI tools
-
-Development: Jupyter Notebook, Google Colab
-
-Technologies listed represent the tools and areas covered across the repository; individual projects may use different subsets.
-
-Repository Structure
-
-Advanced-Machine-Learning-and-Deep-Learning-Projects/
-│
-├── NLP/
-│   ├── Sentence_Embeddings_and_Similarity.ipynb
-│   ├── Sentence_Transformers_Projects.ipynb
-│   ├── Quora_Questions_Suggester.ipynb
-│   ├── Similar_Research_Paper_Recommendation.ipynb
-│   ├── Question_Answer_Retrieval.ipynb
-│   └── Extractive_Text_Summarization.ipynb
-│
-├── Generative_AI/
-│   └── ReGenRead.ipynb
-│
-└── README.md
-
-The structure above is an overview of the project categories, not the current physical folder structure.
-
-Research Interests
-
-My practical work has encouraged me to explore several questions:
-
-How can AI systems identify meaning and relationships between sentences?
-
-How do language models represent and retrieve information?
-
-What are the limitations of automated language processing?
-
-How can NLP systems better understand context and human communication?
-
-How can AI technologies improve access to information across different languages?
-
-I am particularly interested in further exploring machine translation, multilingual NLP, semantic understanding, and the role of human context in AI-generated language.
-
-Running the Notebooks
-
-Most notebooks can be opened using Google Colab or Jupyter Notebook.
-
-Clone this repository:
-
+```bash
 git clone https://github.com/MUHAMMAD-SULEMAN-10/Advanced-Machine-Learning-and-Deep-Learning-Projects.git
 
-Open the required notebook.
+cd Advanced-Machine-Learning-and-Deep-Learning-Projects
+```
 
-Install the dependencies required by that particular notebook.
+### Run the Notebooks
 
-Run the notebook cells in sequence.
+1. Open the notebook you want to explore.
+2. Use Google Colab or Jupyter Notebook.
+3. Install the dependencies required by the selected notebook.
+4. Run the notebook cells in sequence.
 
-Connect
+---
 
-GitHub: MUHAMMAD-SULEMAN-10
+## Repository Structure
 
-I welcome opportunities to learn, collaborate, and contribute to research in Artificial Intelligence, Natural Language Processing, and Machine Learning.
+The repository currently contains individual notebooks covering NLP, machine learning, and generative AI experiments.
+
+```text
+Advanced-Machine-Learning-and-Deep-Learning-Projects/
+│
+├── Sentence Embeddings and Similarity
+├── Sentence-BERT and Sentence Transformers
+├── Quora Questions Suggester
+├── Research Paper Recommendation
+├── Question-Answer Retrieval
+├── Extractive Text Summarization
+├── ReGenRead - AI-Powered Book & Article Regenerator
+│
+└── README.md
+```
+
+---
+
+## Connect
+
+**GitHub:** [Muhammad Suleman](https://github.com/MUHAMMAD-SULEMAN-10)
+
+I am interested in research, collaboration, and opportunities in Artificial Intelligence, Natural Language Processing, Machine Learning, and multilingual language technologies.
+
+Thank you for visiting this repository.
